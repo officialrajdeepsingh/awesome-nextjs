@@ -389,6 +389,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Heroshot](https://github.com/omachala/heroshot) - Screenshot automation CLI for documentation. Define screenshots once in config, regenerate all with one command using Playwright. Includes a Next.js integration.
 - [cms-lab](https://github.com/i-afaqrashid/cms-lab) - CLI that checks headless CMS content against your Next.js routes and fails CI on broken routes, SEO gaps, and content drift.
 - [NextPerf](https://github.com/apps/nextperf) - Automated Next.js bundle regression detection and PR size reporting via Vercel webhooks.
+- [edge-crypto-check](https://github.com/JangYS0/edge-crypto-check) - Zero-dependency CLI that scans Next.js Edge Middleware and Edge Route Handlers for unsupported Node \crypto\, \Buffer\, and \s\ APIs before deployment.
 
 ## Error Handling
 
