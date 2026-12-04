@@ -202,7 +202,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Permit.io](https://www.permit.io) - Authorization as a service solution for RBAC, ABAC, and ReBAC implementation.
 - [Stack Auth](https://stack-auth.com) - Open-source suite of tools for authentication and user management that you can implement in minutes.
 - [Neon Auth](https://neon.com/docs/neon-auth/overview) - Managed authentication that syncs users directly into your Neon PostgreSQL database; built on Better Auth.
-- [Scalekit](https://scalekit.com) - Scalekit provides auth and actions on behalf of users, with 1,100+ connectors and 55,000+ tools.
+- [Scalekit](https://scalekit.com) - Provides auth and actions on behalf of users, with 1,100+ connectors and 55,000+ tools.
 - [FusionAuth](https://fusionauth.io) - Modern, self-hosted Customer Identity and Access Management (CIAM) solution with a hybrid, single-tenant deployment, allowing you to develop and test anywhere.
 
 ## React Form
@@ -229,6 +229,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 ## Cache Handler
 
 [Next.js Turbo Redis Cache](https://github.com/trieb-work/Next.js-turbo-redis-cache) - Redis cache handler solution for Next.js App Router. Built for production-ready, large-scale projects with batch tag invalidation, request deduplication, in-memory caching, and efficient tag management.
+
 - [KVDock](https://github.com/zisam-glitch/kvdock) - Zero-dependency Next.js App Router incremental cache handler with multi-tier L1/L2 storage and single-flight stampede protection.
 
 ## State Management
