@@ -165,7 +165,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Strapi](https://strapi.io/) - Powerful open-source Node.js-based CMS suitable for small to large-scale websites.
 - [Ghost CMS](https://ghost.org/) - Popular open-source CMS for creating blogs, offering a simple, user-friendly API.
 - [Netlify CMS](https://github.com/decaporg/decap-cms) - Decap CMS(Netlify CMS) work with all type of static site generators. It permits users to edit, update, and delete content on any site built with a static generator. You can use Decap CMS without any technical knowledge.
-- [Forestry](https://forestry.io/) - Headless CMS that is easy to customize, configure, and integrate with all types of static site generators.
+
 - [Craft CMS](https://craftcms.com/) - Flexible, user-friendly CMS for creating the web.
 - [Payload CMS](https://payloadcms.com) - Build a modern backend admin UI with Payload CMS. No black magic, all TypeScript, and fully open-source, Payload is both an app framework and a headless CMS.
 - [Pages CMS](https://pagescms.org) - A user-friendly and no-hassle CMS for static site generators.
@@ -202,7 +202,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Permit.io](https://www.permit.io) - Authorization as a service solution for RBAC, ABAC, and ReBAC implementation.
 - [Stack Auth](https://stack-auth.com) - Open-source suite of tools for authentication and user management that you can implement in minutes.
 - [Neon Auth](https://neon.com/docs/neon-auth/overview) - Managed authentication that syncs users directly into your Neon PostgreSQL database; built on Better Auth.
-- [Scalekit](https://scalekit.com) - Scalekit provides auth and actions on behalf of users, with 500+ connectors and 20,000+ tools.
+- [Scalekit](https://scalekit.com) - Scalekit provides auth and actions on behalf of users, with 1,100+ connectors and 55,000+ tools.
 - [FusionAuth](https://fusionauth.io) - Modern, self-hosted Customer Identity and Access Management (CIAM) solution with a hybrid, single-tenant deployment, allowing you to develop and test anywhere.
 
 ## React Form
@@ -282,6 +282,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Billing SDK](https://billingsdk.com) - Type-safe billing and subscription components (pricing tables, usage meters, plan upgrade flows) for React, built with TypeScript, Tailwind CSS, and shadcn/ui.
 - [OTF UI SDK](https://otf-kit.dev/components) ([source](https://github.com/otf-kit/sdk)) - Free MIT UI packages for web and native with shared component names and design tokens; the web package includes a Next.js setup.
 - [Glassy UI](https://glassyui.com) - Open-source glass components and a theme for shadcn/ui apps, installed as source with the shadcn CLI.
+- [Markstream React](https://github.com/Simon-He95/markstream-vue) - Streaming Markdown renderer for React and Next.js AI chat interfaces, with Mermaid and KaTeX support.
 
 ## Shadcn UI
 
