@@ -155,6 +155,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Kostra](https://kostra.io) - Next.js SaaS boilerplate with authentication, Stripe billing, credit-based usage billing, admin dashboard, and full TypeScript.
 - [MailKite SaaS Starter](https://github.com/mailkite/saas-startup) - Production-ready Next.js 15 SaaS starter with self-contained authentication (Google/GitHub OAuth + email/password, no auth vendor), Stripe subscriptions, teams, PostgreSQL/Drizzle, and a dark-first UI.
 - [Full-Stack AI Agent Template](https://github.com/vstorm-co/full-stack-ai-agent-template) - Project generator for a Next.js frontend and FastAPI backend with an AI agent chat over WebSocket streaming, RAG, authentication, and Docker setup.
+- [supastack](https://supastack.dev) - Multi-platform SaaS starter kit for web (Next.js), mobile (Expo), desktop (Tauri) and browser extension (WXT) with auth, billing, teams and AI.
 
 ## Headless CMS
 
@@ -164,7 +165,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Strapi](https://strapi.io/) - Powerful open-source Node.js-based CMS suitable for small to large-scale websites.
 - [Ghost CMS](https://ghost.org/) - Popular open-source CMS for creating blogs, offering a simple, user-friendly API.
 - [Netlify CMS](https://github.com/decaporg/decap-cms) - Decap CMS(Netlify CMS) work with all type of static site generators. It permits users to edit, update, and delete content on any site built with a static generator. You can use Decap CMS without any technical knowledge.
-- [Forestry](https://forestry.io/) - Headless CMS that is easy to customize, configure, and integrate with all types of static site generators.
+
 - [Craft CMS](https://craftcms.com/) - Flexible, user-friendly CMS for creating the web.
 - [Payload CMS](https://payloadcms.com) - Build a modern backend admin UI with Payload CMS. No black magic, all TypeScript, and fully open-source, Payload is both an app framework and a headless CMS.
 - [Pages CMS](https://pagescms.org) - A user-friendly and no-hassle CMS for static site generators.
@@ -201,7 +202,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Permit.io](https://www.permit.io) - Authorization as a service solution for RBAC, ABAC, and ReBAC implementation.
 - [Stack Auth](https://stack-auth.com) - Open-source suite of tools for authentication and user management that you can implement in minutes.
 - [Neon Auth](https://neon.com/docs/neon-auth/overview) - Managed authentication that syncs users directly into your Neon PostgreSQL database; built on Better Auth.
-- [Scalekit](https://scalekit.com) - Scalekit provides auth and actions on behalf of users, with 500+ connectors and 20,000+ tools.
+- [Scalekit](https://scalekit.com) - Scalekit provides auth and actions on behalf of users, with 1,100+ connectors and 55,000+ tools.
 - [FusionAuth](https://fusionauth.io) - Modern, self-hosted Customer Identity and Access Management (CIAM) solution with a hybrid, single-tenant deployment, allowing you to develop and test anywhere.
 
 ## React Form
@@ -227,6 +228,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 ## Cache Handler
 
 [Next.js Turbo Redis Cache](https://github.com/trieb-work/Next.js-turbo-redis-cache) - Redis cache handler solution for Next.js App Router. Built for production-ready, large-scale projects with batch tag invalidation, request deduplication, in-memory caching, and efficient tag management.
+- [KVDock](https://github.com/zisam-glitch/kvdock) - Zero-dependency Next.js App Router incremental cache handler with multi-tier L1/L2 storage and single-flight stampede protection.
 
 ## State Management
 
@@ -304,6 +306,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [React Bits](https://reactbits.dev) - React components for creative developers offer customizable animated elements and backgrounds that integrate seamlessly, enhancing your project's appeal.
 - [Flagcn](https://flagcn.dev/) - Accessible React flag component registry for shadcn ui.
 - [Tailwindadmin](https://tailwind-admin.com/) - Open-Source React Tailwind Admin Dashboard Template with Shadcn.
+- [ReUI](https://reui.io/?utm_source=awesome-nextjs&utm_medium=directory&utm_campaign=reui-nov26) - Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns!
 
 ## Animation
 
