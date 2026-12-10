@@ -309,6 +309,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Flagcn](https://flagcn.dev/) - Accessible React flag component registry for shadcn ui.
 - [Tailwindadmin](https://tailwind-admin.com/) - Open-Source React Tailwind Admin Dashboard Template with Shadcn.
 - [ReUI](https://reui.io/?utm_source=awesome-nextjs&utm_medium=directory&utm_campaign=reui-nov26) - Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns!
+- [MicroKit UI](https://microkit.co) - MIT shadcn registry of 59 accessible React and Tailwind microinteraction components (buttons, tabs, inputs, number fields, checkboxes, menus), plus an agent skill that installs them where a UI gives no feedback.
 
 ## Animation
 
