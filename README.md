@@ -69,6 +69,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 
 ## Tools
 
+- [VibePreflight](https://github.com/dvqn-neyugn/vibepreflight) - Zero-dependency local CLI (`npx vibepreflight-cli scan .`) and VS Code extension for Next.js + Supabase pre-launch security & RLS auditing.
 - [Next auth](https://www.npmjs.com/package/next-auth) - Authorization library tailored for Next.js apps.
 - [Next PWA](https://www.npmjs.com/package/next-pwa) - Adds Progressive Web App capabilities to Next.js projects.
 - [Next.js progress bar](https://www.npmjs.com/package/Next.js-progressbar) - Displays a loading indicator for Next.js route changes.
