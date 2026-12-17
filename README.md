@@ -96,6 +96,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [V0](https://v0.dev) - Generates copy-and-paste-friendly React code based on shadcn UI and Tailwind CSS that people can use in their projects.
 - [Creatr](https://getcreatr.com) - AI-driven design tool that transforms your ideas into captivating designs.
 - [Lovable](https://lovable.dev) - AI tool that assists you in building front-end applications.
+- [Indian Statute MCP](https://github.com/kinverylong-ai/indian-statute-mcp) - Local stdio MCP server for offline Indian statutory compliance lookup (`DPDP-2023`, `IT-2000`, `MSMED-2006`).
 - [HeroUI Chat](https://heroui.chat) - Hero UI Chat is an AI tool that easily transforms your ideas into beautiful apps.
 - [Bolt.new](https://bolt.new) - An AI tool that prompts, runs, edits, and deploys full-stack web and mobile apps.
 
