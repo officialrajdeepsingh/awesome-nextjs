@@ -63,7 +63,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 
 - [Turborepo](https://turbo.build/repo) - High-performance build system for JavaScript and TypeScript codebases.
 - [Turbopack](https://turbo.build/pack) - Incremental bundler optimized for JavaScript and TypeScript, written in Rust.
-- [Swr](https://github.com/vercel/swr) - React Hooks for Data Fetching.
+- [SWR](https://github.com/vercel/swr) - React Hooks for Data Fetching.
 - [Satori](https://github.com/vercel/satori) - Enlightened library to convert HTML and CSS to SVG.
 - [React tweet](https://github.com/vercel/react-tweet) - Embed tweets in your React application.
 
@@ -75,7 +75,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Next themes](https://www.npmjs.com/package/next-themes) - You can enable the dark-to-light theme toggle with next-themes in your Next.js app.
 - [Next video](https://github.com/muxinc/next-video) - The next video is a React component for adding video to your Next.js application.
 - [Next MDX](https://www.npmjs.com/package/@next/mdx) - To use MDX with Next.js.
-- [Tempeh](https://tempeh-docs.vercel.app) - Declarative routing library for Next.js with typesafe url params. Provides plugin replacement for existing Link tag in Next.js app dir.
+- [Tempeh](https://tempeh-docs.vercel.app) - Declarative routing library for Next.js with type-safe URL params. Provides a plugin replacement for the existing Link tag in the Next.js app dir.
 - [Color core](https://npmjs.com/package/color-core) - The color core package is a powerful, type-safe color manipulation library for TypeScript and JavaScript applications.
 - [Geist Font](https://vercel.com/font) - Typeface crafted specifically for developers and designers.
 - [NextStepjs](https://nextstepjs.vercel.app) - A lightweight onboarding flow library for Next.js applications. Provides a simple way to create product tours.
@@ -88,7 +88,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 ## SEO
 
 - [Next SEO](https://www.npmjs.com/package/next-seo) - A plugin that helps manage SEO in Next.js.
-- [Next sitemap](https://www.npmjs.com/package/next-sitemap) - The next sitemap library helps you create a sitemap file in your Next.js application.
+- [Next sitemap](https://www.npmjs.com/package/next-sitemap) - The Next sitemap library helps you create a sitemap file in your Next.js application.
 - [Generate Metadata](https://github.com/ludicroushq/generate-metadata) - AI-powered metadata SDK/headless CMS for Next.js. Auto-generates SEO titles, descriptions, and OpenGraph/Twitter tags from your content.
 
 ## AI
@@ -125,7 +125,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [MDXTS](https://www.mdxts.dev) - The MDXTS is a content & documentation SDK for React and Next.js. It helps to build a documentation website quickly and efficiently.
 - [Mintlify](https://mintlify.com) - Next.js-based platform for documentation sites. Beautiful out of the box, easy to maintain, and built to convert users.
 - [Docusaurus](https://docusaurus.io/) - A tool that enables teams and individuals to easily publish documentation websites.
-- [eziwiki](https://eziwiki.vercel.app/) - Documentation and wiki site generator with wiki links, backlinks and a graph view. Markdown is rendered at build time and exported as a static site.
+- [eziwiki](https://eziwiki.vercel.app/) - Documentation and wiki site generator with wiki links, backlinks, and a graph view. Markdown is rendered at build time and exported as a static site.
 
 ## Next.js blog template
 
@@ -199,7 +199,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Okta](https://www.okta.com/) - Okta's Identity Clouds provide secure access and authentication, placing identity at the core of business security and growth.
 - [PropelAuth](https://www.propelauth.com) - End-to-end managed user authentication specializing in B2B use cases.
 - [Better Auth](https://www.better-auth.com) - Framework-agnostic authentication and authorization framework for TypeScript.
-- [Permit.io](https://www.permit.io) - Authorization as a service solution for RBAC, ABAC, and ReBAC implementation.
+- [Permit.io](https://www.permit.io) - Authorization-as-a-service solution for RBAC, ABAC, and ReBAC implementation.
 - [Stack Auth](https://stack-auth.com) - Open-source suite of tools for authentication and user management that you can implement in minutes.
 - [Neon Auth](https://neon.com/docs/neon-auth/overview) - Managed authentication that syncs users directly into your Neon PostgreSQL database; built on Better Auth.
 - [Scalekit](https://scalekit.com) - Provides auth and actions on behalf of users, with 1,100+ connectors and 55,000+ tools.
@@ -207,7 +207,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 
 ## React Form
 
-- [React Hook Form](https://react-hook-form.com) - The React Hook Form is a performant, flexible, and extensible library used for building forms.
+- [React Hook Form](https://react-hook-form.com) - React Hook Form is a performant, flexible, and extensible library used for building forms.
 - [Conform](https://github.com/edmundhung/conform) - Type-safe form validation library with full support for server frameworks like Remix and Next.js.
 - [Formiz](https://formiz-react.com) - Build a React multi-step and complex validation form very easily with Formiz.
 - [TanStack Form](https://tanstack.com/form/latest) - The ultimate solution for handling forms in web applications.
@@ -302,7 +302,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [8StarLabs UI](https://ui.8starlabs.com/?utm_source=awesome-nextjs&utm_medium=referral&utm_campaign=directory_listing) - A set of beautifully designed components for developers who want niche, high-utility UI elements that you won't find in standard libraries.
 - [LocalMode UI](https://localmode.ai) - Local-first shadcn registry of 107 AI UI primitives and 36 composed blocks (chat, RAG, transcription, CLIP search) installable via npx shadcn add. Runs models entirely in the browser, no servers or API keys.
 - [Bklit](https://bklit.com) - A component library built on top of shadcn/ui for creating charts and data visualizations.
-- [Canvas UI](https://canvasui.dev) - An open source library of creative components drawn on canvas. Real HTML, rendered inside a canvas element, with WebGL effects running over it. Copy, paste, and ship.
+- [Canvas UI](https://canvasui.dev) - An open-source library of creative components drawn on canvas. Real HTML, rendered inside a canvas element, with WebGL effects running over it. Copy, paste, and ship.
 - [Shadcn Dashboard](https://shadcndashboard.dev/) - A production-ready shadcn dashboard kit with reusable UI blocks, components, and built-in AI prompts for React, Next.js, TypeScript, Tailwind CSS, and Supabase. Built on Base UI primitives for modern, scalable applications.
 - [Lifeline](https://github.com/evilrabbit/lifeline) - A timeline component for Next.js that shows milestones over time.
 - [React Bits](https://reactbits.dev) - React components for creative developers offer customizable animated elements and backgrounds that integrate seamlessly, enhancing your project's appeal.
@@ -328,7 +328,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Icon Monstr](https://iconmonstr.com/) - Free, monstrously big, and continuously growing icon library.
 - [Icon SVG](https://iconsvg.xyz/) - ICONSVG is a tool to simplify finding and generating common icons for your project.
 - [Iconoir](https://iconoir.com/) - Open-source library with 1300+ unique SVG icons, designed on a 24x24 pixels grid. No premium icons, no email sign-up, no newsletters.
-- [Icons download](https://icons.download/) - The icons download library is a free universal open-source icons library with 16 styles.
+- [Icons download](https://icons.download/) - The Icons download library is a free universal open-source icon library with 16 styles.
 - [Simple Icons](https://simpleicons.org/) - Open-source SVG icons library that provides popular brand icons.
 - [Monicon](https://monicon-docs.vercel.app/) - Universal icon library with over 200,000 icons, including popular sets like Material Design, Feather, and Font Awesome.
 - [Feather](https://feathericons.com) - Collection of beautifully simple open-source icons.
@@ -338,7 +338,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Obra Icons](https://icons.obra.studio) - The Obra icons are a simple, consistent set of icons, perfect for user interfaces.
 - [Shadcn Icons](https://www.shadcn.io/icons) - React Icons for shadcn/ui.
 - [Remix Icon](https://remixicon.com) - Open-source library of high-quality, neutral-style system symbols designed specifically for designers and developers.
-- [theSVG](https://www.thesvg.org) - Free brand SVG icons for developers, designers, and teams. Use them in any project, no attribution required.
+- [theSVG](https://www.thesvg.org) - Free brand SVG icons for developers, designers, and teams. Use them in any project; no attribution required.
 - [Developer icons](https://github.com/xandemon/developer-icons) - A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.
 - [Logos](https://logos.lndev.me) - Discover 14,790 free SVG logos for apps, dev tools, and tech brands. Easily search, filter by category, and download or copy with a single click.
 - [Aria Icons](https://github.com/LeulAria/Aria-Icons) - Search 1.4M open-source SVG icons and add them as SVG or React components via CLI or MCP.
@@ -348,8 +348,8 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 
 - [Fusejs](https://fusejs.io/) - Popular, powerful, lightweight search library for creating search functionality for sites.
 - [Flex Search](https://github.com/nextapps-de/flexsearch) - Next-Generation full-text search library for Browser and Node.js.
-- [Orama](https://docs.oramasearch.com/) - Powerful full-text search engine that works both on client and server.
-- [Algolia](https://www.algolia.com) - Enable search infrastructure with real-time results for websites and mobile applications.
+- [Orama](https://docs.oramasearch.com/) - Powerful full-text search engine that works both on the client and server.
+- [Algolia](https://www.algolia.com) - Enables search infrastructure with real-time results for websites and mobile applications.
 - [Meilisearch](https://www.meilisearch.com) - A lightning-fast search API that seamlessly integrates with any framework, website, and workflow.
 
 ## Ready-Made Reactjs Hooks
@@ -365,16 +365,16 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 
 ## Tailwind CSS
 
-- [Flowbite](https://flowbite.com/) - Popular library built with Tailwind CSS that provides inbuilt components for developers.
+- [Flowbite](https://flowbite.com/) - Popular library built with Tailwind CSS that provides built-in components for developers.
 - [Material Tailwind](https://www.material-tailwind.com/) - Ready-made components to design pure HTML and React website layouts using material-inspired Tailwind components.
 - [Meraki UI](https://merakiui.com/) - Collection of 144+ custom UI components built with Tailwind CSS and Alpine JS.
 - [Sailboat UI](https://sailboatui.com/) - Collection of 150+ Tailwind CSS components built with Tailwind CSS and Alpine.js.
-- [Kometa](https://kitwind.io/products/kometa/) - Offers 130 inbuilt Tailwind CSS-based components, and it is free.
+- [Kometa](https://kitwind.io/products/kometa/) - Offers 130 built-in Tailwind CSS-based components, and it is free.
 - [Headless UI](https://headlessui.com) - Tailwind CSS-based component library built for React developers.
 - [Daisy UI](https://daisyui.com/) - Open-source UI library based on Tailwind CSS.
 - [Hyper UI](https://www.hyperui.dev/) - Free, open-source Tailwind CSS component bundle with modern design.
 - [Flowrift](https://flowrift.com/c/banner) - Free, open-source Tailwind CSS component library providing category-based components for websites.
-- [Tailwind UI kit](https://tailwinduikit.com/) - Extensive list of inbuilt components; free plan offers 250 components, paid plan unlocks all templates.
+- [Tailwind UI kit](https://tailwinduikit.com/) - Extensive list of inbuilt components; free plan offers 250 components; paid plan unlocks all templates.
 - [Tailwind kit](https://www.tailwind-kit.com/) - Access to over 250 free Tailwind CSS-based components.
 - [Wickedblocks](https://wickedblocks.dev/) - Free set of 120 fully responsive Tailwind CSS components ready to copy and paste into projects.
 - [Tailus](https://tailus.io/) - UI components and templates built on Tailwind CSS, offering a rich and modern experience.
@@ -393,7 +393,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 
 - [TypeScript](https://www.typescriptlang.org/) - Typed superset of JavaScript that helps write production-ready code.
 - [@next/eslint-plugin-next](https://www.npmjs.com/package/@next/eslint-plugin-next) - Next/eslint-plugin help to resolve the error.
-- [@next/bundle-analyzer](https://www.npmjs.com/package/@next/bundle-analyzer) - Analyzer your Next.js bundle size using a Webpack bundle analyzer.
+- [@next/bundle-analyzer](https://www.npmjs.com/package/@next/bundle-analyzer) - Analyze your Next.js bundle size using a Webpack bundle analyzer.
 - [Heroshot](https://github.com/omachala/heroshot) - Screenshot automation CLI for documentation. Define screenshots once in config, regenerate all with one command using Playwright. Includes a Next.js integration.
 - [cms-lab](https://github.com/i-afaqrashid/cms-lab) - CLI that checks headless CMS content against your Next.js routes and fails CI on broken routes, SEO gaps, and content drift.
 - [NextPerf](https://github.com/apps/nextperf) - Automated Next.js bundle regression detection and PR size reporting via Vercel webhooks.
@@ -401,7 +401,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 ## Error Handling
 
 - [React Error Boundary](https://www.npmjs.com/package/react-error-boundary?activeTab=readme) - The React error boundary package is a reusable React error boundary component. You can wrap your application with an Error Boundary component around other React components to catch errors and render a fallback UI.
-- [Use error boundary](https://www.npmjs.com/package/use-error-boundary) - The use-error-boundary is a React hook, it is built to handle error boundaries in your React functional components.
+- [Use error boundary](https://www.npmjs.com/package/use-error-boundary) - The use-error-boundary is a React hook; it is built to handle error boundaries in your React functional components.
 
 ## VS Code Extensions
 
@@ -415,11 +415,11 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Gimli](https://gimli.app/) - Chrome extension offering a visual tool for front-end developers to build with Tailwind CSS.
 - [Next.js Utilities Extension](https://chrome.google.com/webstore/detail/Next.js-utilities-extensio/ffcogmoganomoabikgmcmckdgojnpldo) - Chrome extension that shows the size of Next.js static data without requiring additional setup.
 - [GitHub Web IDE](https://chromewebstore.google.com/detail/github-web-ide/adjiklnjodbiaioggfpbpkhbfcnhgkfe) - Open any GitHub repositories in an online web (cloud) IDE like VS Code, GitHub Dev, Code Sandbox, Repl.it, Gitpod, etc.
-- [Next Network](https://chromewebstore.google.com/detail/next-network/jfdfcgpbpbbemkmdffgliagfoggdjmmc) - Devtools extension that allows monitoring server-side requests being sent by the local Next.js application.
+- [Next Network](https://chromewebstore.google.com/detail/next-network/jfdfcgpbpbbemkmdffgliagfoggdjmmc) - DevTools extension that allows monitoring server-side requests being sent by the local Next.js application.
 - [Poszo Next.js Security Headers Starter](https://github.com/poszothebuilder/poszo-nextjs-security-headers) - Dependency-free security headers starter and production verifier for Next.js deployments.
 
 ## Utility (Others)
 
-- [Demo posts for markdown](https://github.com/frontendweb3/Demo-markdown-posts) - Demo markdown posts are used to design your new blog base template. You do not write markdown demo posts. You can use demo markdown posts with any static site generator that supports markdown. for example, Next.js, Gatsby, Lume, Fresh, etc. Demo markdown posts are written with Lorem Ipsum. I can use bold, italic, code block, inline code, links, images, and quotes in markdown posts.
+- [Demo posts for markdown](https://github.com/frontendweb3/Demo-markdown-posts) - Demo markdown posts are used to design your new blog base template. You do not write markdown demo posts. You can use demo markdown posts with any static site generator that supports markdown. For example, Next.js, Gatsby, Lume, Fresh, etc. Demo markdown posts are written with Lorem Ipsum. I can use bold, italics, code blocks, inline code, links, images, and quotes in markdown posts.
 - [Jam Stack](https://jamstack.org) - A list of resources related to CMS and site generators across the programming world.
 - [NetLoc8 SDK](https://github.com/netloc8/netloc8-js) - IP geolocation SDK for Next.js with server-side proxy, React context, and smart timezone reconciliation.
