@@ -321,7 +321,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [React icons](https://react-icons.github.io/react-icons/) - Use the popular SVG icons in your React projects easily with react-icons.
 - [MUI Icons](https://mui.com/material-ui/material-icons/) - Material icons are ready to use with React, officially designed and maintained by the MUI team.
 - [Icon Buddy](https://iconbuddy.app/) - Download, customize, edit, and personalize from over 180k open-source icons.
-- [Flowbite Icon](https://flowbite.com/icons/) - Flowbite Icons is a 487+ free and open-source SVG icon library. It is compatible with Flowbite and Tailwind CSS, based on solid and outline styles with React (JSX) and Figma support.
+- [Flowbite Icon](https://flowbite.com/icons/) - Flowbite Icons is a 487+ free and open-source SVG icon library. It is compatible with Flowbite and Tailwind CSS, with solid and outline styles, plus React (JSX) and Figma support.
 - [Hero Icons](https://heroicons.com/) - Beautiful hand-crafted SVG icons by the makers of Tailwind CSS.
 - [Lucide](https://lucide.dev/) - Beautiful & consistent icons Made by the community.
 - [Eva Icons](https://akveo.github.io/eva-icons) - Pack of over 480 beautifully crafted open-source icons for common use.
@@ -329,7 +329,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Icon SVG](https://iconsvg.xyz/) - ICONSVG is a tool to simplify finding and generating common icons for your project.
 - [Iconoir](https://iconoir.com/) - Open-source library with 1300+ unique SVG icons, designed on a 24x24 pixels grid. No premium icons, no email sign-up, no newsletters.
 - [Icons download](https://icons.download/) - The Icons download library is a free universal open-source icon library with 16 styles.
-- [Simple Icons](https://simpleicons.org/) - Open-source SVG icons library that provides popular brand icons.
+- [Simple Icons](https://simpleicons.org/) - Open-source SVG icon library that provides popular brand icons.
 - [Monicon](https://monicon-docs.vercel.app/) - Universal icon library with over 200,000 icons, including popular sets like Material Design, Feather, and Font Awesome.
 - [Feather](https://feathericons.com) - Collection of beautifully simple open-source icons.
 - [Hugeicons](https://hugeicons.com/) - Beautiful icons for designers and developers.
@@ -343,6 +343,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [Logos](https://logos.lndev.me) - Discover 14,790 free SVG logos for apps, dev tools, and tech brands. Easily search, filter by category, and download or copy with a single click.
 - [Aria Icons](https://github.com/LeulAria/Aria-Icons) - Search 1.4M open-source SVG icons and add them as SVG or React components via CLI or MCP.
 - [Boxicons](https://boxicons.com/) - Free icon set with tree-shakeable React components, SVGs and an icon font; v3 (4,000+ icons) is MIT.
+- [ReIcon](https://reicon.dev/) - The icon library designers truly desire: free, open-source SVG icons. Featuring 2,700 pixel-perfect icons in both Outline and Filled styles, crafted for designers and developers
 
 ## Static Search library
 
