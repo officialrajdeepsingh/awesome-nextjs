@@ -248,6 +248,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 ## Analytics
 
 - [Next.js Google Analytics](https://www.npmjs.com/package/Next.js-google-analytics) - Add Google Analytics to your Next.js app.
+- - [next-plausible](https://github.com/4lejandrito/next-plausible) - Simple integration for Plausible Analytics in Next.js.
 
 ## React UI Library
 
