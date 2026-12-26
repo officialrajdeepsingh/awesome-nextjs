@@ -287,6 +287,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [OTF UI SDK](https://otf-kit.dev/components) ([source](https://github.com/otf-kit/sdk)) - Free MIT UI packages for web and native with shared component names and design tokens; the web package includes a Next.js setup.
 - [Glassy UI](https://glassyui.com) - Open-source glass components and a theme for shadcn/ui apps, installed as source with the shadcn CLI.
 - [Markstream React](https://github.com/Simon-He95/markstream-vue) - Streaming Markdown renderer for React and Next.js AI chat interfaces, with Mermaid and KaTeX support.
+- [Winkfold](https://winkfold.dev) - Animated, interactive SVG avatars for Next.js App Router and RSC (0 KB client JS via `/server`, zero dependencies, 163 handcrafted characters).
 
 ## Shadcn UI
 
