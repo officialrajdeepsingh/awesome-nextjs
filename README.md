@@ -66,6 +66,7 @@ If you find this list useful, please consider [sponsoring](https://github.com/sp
 - [SWR](https://github.com/vercel/swr) - React Hooks for Data Fetching.
 - [Satori](https://github.com/vercel/satori) - Enlightened library to convert HTML and CSS to SVG.
 - [React tweet](https://github.com/vercel/react-tweet) - Embed tweets in your React application.
+- [JSON Viewer & Formatter](https://neocortexai.in/json-viewer) - Local Chrome extension for formatting, syntax-highlighting, tree-viewing, and searching JSON payloads.
 
 ## Tools
 
